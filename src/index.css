@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 240 20% 98%;
+    --foreground: 240 15% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 15% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 15% 12%;
+
+    /* Purple primary */
+    --primary: 255 80% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 240 15% 95%;
+    --secondary-foreground: 240 15% 12%;
+
+    --muted: 240 10% 93%;
+    --muted-foreground: 240 8% 45%;
+
+    /* Cyan accent */
+    --accent: 190 85% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 150 60% 42%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 240 12% 88%;
+    --input: 240 12% 88%;
+    --ring: 255 80% 60%;
+
+    --radius: 0.75rem;
+
+    /* Sidebar */
+    --sidebar-background: 240 15% 12%;
+    --sidebar-foreground: 240 10% 92%;
+    --sidebar-primary: 255 80% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 12% 18%;
+    --sidebar-accent-foreground: 240 10% 92%;
+    --sidebar-border: 240 10% 22%;
+    --sidebar-ring: 255 80% 60%;
+  }
+
+  .dark {
+    /* Deep midnight look */
+    --background: 240 18% 6%;
+    --foreground: 240 10% 95%;
+
+    --card: 240 18% 10%;
+    --card-foreground: 240 10% 95%;
+
+    --popover: 240 18% 10%;
+    --popover-foreground: 240 10% 95%;
+
+    --primary: 255 85% 65%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 240 14% 16%;
+    --secondary-foreground: 240 10% 95%;
+
+    --muted: 240 12% 18%;
+    --muted-foreground: 240 8% 65%;
+
+    --accent: 190 85% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 60% 35%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 12% 20%;
+    --input: 240 12% 20%;
+    --ring: 255 85% 65%;
+
+    --sidebar-background: 240 18% 5%;
+    --sidebar-foreground: 240 10% 92%;
+    --sidebar-primary: 255 85% 65%;
+    --sidebar-accent: 240 14% 14%;
+    --sidebar-border: 240 12% 16%;
+    --sidebar-ring: 255 85% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
